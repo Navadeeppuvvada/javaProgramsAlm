@@ -1,5 +1,8 @@
 interface Payment {
     void pay();
+    default void payment(){
+        System.out.print("Java ");
+    }
 }
 
 class CreditCard implements Payment {
